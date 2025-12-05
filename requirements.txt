@@ -1,0 +1,10 @@
+# Voice-to-Voice Assistant
+#pyaudio==0.2.13          # use .whl from https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio if pip fails
+websockets==12.0
+twilio==8.10.0
+python-dotenv==1.0.0
+aiohttp==3.9.1
+transformers>=4.46.1
+parler-tts>=0.1.0
+huggingface-hub>=1.0.0
+psutil>=5.9.0
